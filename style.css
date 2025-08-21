@@ -1,0 +1,164 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    font-family: "Raleway", sans-serif;
+}
+.header{
+    width: 1920px;
+    height: 960px;
+    
+    
+   
+
+}
+.video{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    z-index: -1;
+    object-fit: cover;
+  
+}
+.nav{
+    width: 1440px;
+    height: 100px;
+   
+}
+    
+.nav ul{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+.nav ul li{
+    display: flex;
+    
+    
+    gap: 7px;
+    margin: auto;
+    color: white;
+    font-size: 6px;
+    position: relative;
+    left: 548px;
+    top: 12px;
+}
+.nav img{
+    position: relative;
+    left: 328px;
+    top: 31px;
+}
+.h1{
+    font-size: 41px;    
+    color: white;
+    position: relative;
+    left: 310px;
+    top: 637px;
+}
+.h3{
+    color: white;
+    position: relative;
+    left: 310px;
+    top: 630px;
+}
+.btn{
+    width: 130px;
+    height: 50px;
+    border-width: 2px;
+    background: transparent; 
+    border: 2px solid white;   
+    color: #ffffff;               /* цвет текста */
+    padding: 10px 20px;
+    cursor: pointer;
+    position: relative;
+    left: 310px;
+    top: 655px;
+
+  
+
+}
+.section{
+    
+}
+.vid{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+    position: absolute;
+    position: relative;
+    bottom: 52px;
+}
+.h{
+    position: relative;
+    bottom: 1000px;
+      
+}
+.j{
+    position: relative;
+    bottom: 1100px;
+    
+}
+.b{
+    
+    position: relative;
+    bottom: 1100px;
+    
+}
+.ivd{
+     width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+    position: relative;
+    bottom:300px;
+
+}
+.space{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+    position: relative;
+    bottom: 430px;
+}   
+.o{
+    position: relative;
+    bottom: 20px;
+}
+.v{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index:-1;
+    position: relative;
+    bottom: 550px;
+}
+.y{
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    object-fit: cover;
+    position: relative;
+    bottom: 660px;
+
+}
+.l{
+    position: relative;
+    bottom: 30px;
+}
+.footer ul{
+    width: 2030px;
+    height: 81px;
+    margin: auto;
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;    
+    position: relative;
+    bottom: 700px;
+}
